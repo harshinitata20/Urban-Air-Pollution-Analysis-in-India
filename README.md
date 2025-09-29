@@ -23,12 +23,19 @@ This project provides in-depth analysis of air quality patterns across India's m
 ## 📊 Key Features
 
 ### 🌟 Interactive Streamlit Dashboard
-- **Real-time Data Exploration**: Filter by city, date range, season
-- **6 Comprehensive Tabs**: Overview, City Analysis, Trends, Weather Impact, Health Assessment, Data Explorer
+- **Real-time Data Exploration**: Filter by city, date range, season, and pollutant types
+- **6 Comprehensive Tabs**: 
+  - 📊 **Overview**: High-level statistics and key insights
+  - 🏙️ **City Analysis**: Deep dive into individual city patterns
+  - 📈 **Trends**: Temporal analysis with interactive time series
+  - 🌤️ **Weather Impact**: Correlation between weather and pollution
+  - 🏥 **Health Assessment**: Risk profiles and health recommendations
+  - 🔍 **Data Explorer**: Raw data access with advanced filtering
 - **Interactive Visualizations**: AQI gauges, trend charts, heatmaps, correlation plots
-- **Health Risk Assessment**: City-wise risk profiles and recommendations
+- **Health Risk Assessment**: City-wise risk profiles and actionable recommendations
 - **Data Export**: Download filtered datasets in CSV format
-- **Responsive Design**: Works on desktop and mobile devices
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Live Updates**: Real-time filtering and chart updates
 
 ### Data Generation
 - Realistic synthetic air quality data for 6 major cities
